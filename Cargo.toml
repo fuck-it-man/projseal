@@ -24,6 +24,8 @@ path = "src/main.rs"
 # --- GUI ---
 iced = { version = "0.14", features = ["tokio"] }
 rfd = "0.17"
+# Window (title bar) icon decoding: only the ico codec is needed.
+image = { version = "0.25", default-features = false, features = ["ico"] }
 
 # --- Crypto ---
 argon2 = "0.6"
